@@ -587,6 +587,7 @@ PRODUCT_PACKAGES += \
     libalLDC \
     libalhLDC \
     libanc_dc_base \
+    libanc_dc_plugin_xiaomi_v2 \
     libaoa \
     libappclassifier \
     libarcsat \
@@ -660,6 +661,7 @@ PRODUCT_PACKAGES += \
     libmdsprpc \
     libmeters-ns \
     libmeters \
+    libmiStereoFactoryRemapBasicLib \
     libmiStereoFactoryRemapLib \
     libmiai_portraitsupernight \
     libmiai_supernight \
