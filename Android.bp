@@ -7640,6 +7640,7 @@ cc_prebuilt_library_shared {
                 "proprietary/vendor/lib64/libarcsoft_dualcam_refocus_front.so",
             ],
             shared_libs: [
+                "libcamera_malloc_shim",
                 "libmpbase",
                 "libOpenCL",
                 "liblog",
@@ -7666,6 +7667,7 @@ cc_prebuilt_library_shared {
                 "proprietary/vendor/lib64/libarcsoft_dualcam_refocus_rear_t.so",
             ],
             shared_libs: [
+                "libcamera_malloc_shim",
                 "libmpbase",
                 "libOpenCL",
                 "liblog",
@@ -7692,6 +7694,7 @@ cc_prebuilt_library_shared {
                 "proprietary/vendor/lib64/libarcsoft_dualcam_refocus_rear_w.so",
             ],
             shared_libs: [
+                "libcamera_malloc_shim",
                 "libmpbase",
                 "libOpenCL",
                 "liblog",
@@ -7917,6 +7920,7 @@ cc_prebuilt_library_shared {
                 "proprietary/vendor/lib64/libcamera_dirty.so",
             ],
             shared_libs: [
+                "libcamera_malloc_shim",
                 "liblog",
                 "libm",
                 "libc",
@@ -9802,6 +9806,7 @@ cc_prebuilt_library_shared {
                 "proprietary/vendor/lib64/libmpbase.so",
             ],
             shared_libs: [
+                "libcamera_malloc_shim",
                 "libc",
             ],
         },
